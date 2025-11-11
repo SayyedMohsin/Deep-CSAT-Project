@@ -1,0 +1,20 @@
+{
+    "model_name": "LightGBM_CSAT_Predictor",
+    "model_type": "LightGBM Regressor",
+    "training_date": "2025-10-07 03:21:32",
+    "performance_metrics": {
+        "mse": 1.7577074344989558,
+        "rmse": 1.325785591450954,
+        "mae": 0.9991736156723398,
+        "r2": 0.08576966805484132
+    },
+    "feature_names": [
+        "Item_price",
+        "response_time_hours",
+        "issue_day_of_week",
+        "issue_hour",
+        "remarks_length",
+        "tenure_days"
+    ],
+    "model_version": "1.0"
+}
